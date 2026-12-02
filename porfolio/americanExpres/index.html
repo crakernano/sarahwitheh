@@ -17,6 +17,8 @@
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     
     <!-- <script src="../assets/js/infinity_carrusel.js"></script> -->
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
     
     
   </head>
@@ -55,7 +57,7 @@
     </div>
 
     </section> 
-    <div style="height: 150px;"></div>
+    <div class="separador"></div>
     <section data-aos="fade-up">
       <div class="container">
         
@@ -66,30 +68,34 @@
         </div>
 
         <div class="row" style="margin-top: 3rem;">
-          <div class="col-12 col-md-3" style="padding-bottom: 3rem;">
+          <div class="col-12 col-lg-3 order-1" style="padding-bottom: 3rem;">
             <span class="project-detail-subtitle">Cliente</span>
-            <p style="padding-top: 1rem;">Agencia de marketing</p>                        
+            <p style="padding-top: 1rem;">Agencia de marketing</p>    
+            <hr>
+            <span class="project-detail-subtitle">Servicio</span>
+            <p style="padding-top: 1rem;">Redes sociales</p>   
           </div>
-          <div class="col-12 col-md-2"></div>
-          <div class="col-12 col-md-7">            
+          <div class="col-12 col-lg-2"></div>
+          <div class="col-12 col-lg-7 order-3">            
             <p><b>American Express</b> impulsa un estilo de vida donde la exclusividad, la innovación y las
             experiencias inolvidables se encuentran. Más que una tarjeta, es una llave que abre puertas a
-            un mundo de beneficios, recompensas y oportunidades únicas. En un entorno donde las
-            marcas deben inspirar y sorprender, <b>American Express</b> conecta con un público que busca vivir
-            intensamente cada momento. A través de estrategias omnicanal, eventos premium y
+            un mundo de beneficios, recompensas y oportunidades únicas.</p>
+
+            <p>En un entorno donde las marcas deben inspirar y sorprender, <b>American Express</b> conecta 
+            con un público que busca vivir intensamente cada momento. A través de estrategias omnicanal, eventos premium y
             experiencias personalizadas, la marca eleva el valor de pertenecer. Cada interacción es una
             invitación a disfrutar lo extraordinario, con el respaldo de una marca que transforma lo
             cotidiano en memorable. American Express: experiencias que dejan huella.</p>
           </div>
         </div>
-
+<!-- 
         <div class="row">
-          <div class="col-12 col-md-3" style="border-top: #E0E0E0 1px solid; padding-top: 3rem;" >
+          <div class="col-12 col-lg-3 order-2" style="border-top: #E0E0E0 1px solid; padding-top: 3rem;" >
             <span class="project-detail-subtitle">Servicio</span>
             <p style="padding-top: 1rem;">Redes sociales</p>            
           </div>
           <div class="col-12 col-md-2"></div>
-        </div>
+        </div> -->
     </div>
     </div>
 
@@ -138,9 +144,18 @@
       </section> <!--Fin de las imagenes destacadas-->
 <div class="separador"></div>
 <!-- Proyectos relacionados--> 
+    <section data-aos="fade-up"> <!-- IDEA-->
+      <div class="container">
+        <div class="row">
+          <div class="col-12">    
+          <span style="display: block; margin-bottom: 1rem;">SIGUE MIRANDO</span>
+          <h2 class="section-title" style="margin-bottom: 3rem;">Proyectos relacionados</h2>
+          </div>
+        </div>
+      </div>
+    </section>    
+    
     <section class="container" data-aos="fade-up" style="max-width: 1770px; margin-left: 14.5%;">
-      <span style="display: block; margin-bottom: 1rem;">SIGUE MIRANDO</span>
-      <h2 class="section-title" style="margin-bottom: 3rem;">Proyectos relacionados</h2>
       <div class="card-container swiper">
         <div class="card-content">
           <div class="swiper-wrapper">
@@ -274,30 +289,86 @@
     
     <div class="separador"></div>
 
-    <footer data-aos="fade-up">
-    <div class="row footer-container">
-        
-        <div class="col-sm-3">
-        <h3>Conóceme un poco en las redes sociales</h3>
-        <p style="margin-top: 2rem;">&copy;<span id="year"></span>, All rights reserved</p>
-        <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
-        <div class="social-menu">
-            <li><a href="https://www.behance.net/sarahwitheh#" target="_blank"><img src="../../assets/img/social/social_Be.png"/></a></li>
-            <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><img src="../../assets/img/social/social_Instagram.png"/></a></li>
-            <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><img src="../../assets/img/social/social_linkedn.png"/></a></li>
-        </div>
-        </div>
-        <div class="col-sm-3"></div>
-        <div class="col-sm-3" style="padding-top: 14px;">
-        <a href="../../index.html#projects-container">PROYECTOS</a>
-        <a href="../../index.html#competence-section">HABILIDADES</a>
-        </div>
-        <div class="col-sm-3" style="padding-top: 14px;">
-        <a href="../../contact.html">CONTACTO</a>
-        <a href="../../index.html#skills-section-anchor">SOBRE MI</a>
-        </div>
+<footer data-aos="fade-up" class="footer footer-desktop" role="contentinfo">
+  <div class="row footer-container">    
+    <div class="col-sm-3">
+      <h3>Conóceme un poco en las redes sociales</h3>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+      <div class="social-menu">        
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
     </div>
-    </footer> 
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3" style="padding-top: 14px;">
+      <a href="#projects-container">PROYECTOS</a>
+      <a href="#competence-section">HABILIDADES</a>
+    </div>
+    <div class="col-sm-3" style="padding-top: 14px;">
+      <a href="contact.html">CONTACTO</a>
+      <a href="#skills-section-anchor">SOBRE MI</a>
+    </div>    
+  </div>
+  </div>
+</footer>
+
+<!-- Footer para tablet -->
+<footer data-aos="fade-up" class="footer footer-tablet" role="contentinfo">
+  <div class="row footer-container">
+    <div class="col-sm-12">
+      <ul class="tablet-footer-nav-menu">
+        <li><a href="#projects-container">PROYECTOS</a></li>
+        <li><a href="#competence-section">HABILIDADES</a></li>
+        <li><a href="contact.html">CONTACTO</a></li>
+        <li><a href="#skills-section-anchor">SOBRE MI</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="row footer-container">    
+    <div class="col-sm-12">
+      <h3>Conóceme un poco en las redes sociales</h3>
+      <div class="social-menu">
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+    </div>
+  </div>
+  </div>
+</footer>
+<!-- Footer para móvil -->
+<footer data-aos="fade-up" class="footer footer-mobile" role="contentinfo">
+  <div class="row footer-container-mobile">
+  <div class="col-12" style="padding-top: 14px;">
+    <div class="row footer-nav-menu">
+      <div class="col-6">
+        <a href="#projects-container">PROYECTOS</a>
+        <a href="#competence-section">HABILIDADES</a>
+      </div>
+      <div class="col-6">
+        <a href="contact.html">CONTACTO</a>
+        <a href="#skills-section-anchor">SOBRE MI</a>
+      </div>
+    </div>
+    <h3>Descubre un poco más en las redes sociales</h3>
+      <div class="social-menu">
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+</footer>
         <!-- === Swiper JS === -->
     <script src="../assets/js/swiper-bundle-min.js"></script>
 
