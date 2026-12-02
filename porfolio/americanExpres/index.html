@@ -28,17 +28,22 @@
       <nav class="navbar navbar-expand-lg">
         <div class="container-fluid">
           <!--<a class="navbar-brand" href="#">SA_ЯⱯH<span style="color: #C30001;">WITHeH.</span></a>-->
-          <a class="navbar-brand" href="../../index.html">SA_<span style="display: inline-block;transform: rotateY(180deg);">R</span><span style="display:inline-block;transform: rotateX(180deg);">A</span>H<span style="color: #C30001;">WITHeH.</span></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <a class="navbar-brand" href="#">SA_<span style="display: inline-block;transform: rotateY(180deg);">R</span><span style="display:inline-block;transform: rotateX(180deg);">A</span>H<span style="color: #C30001;">WITHeH.</span></a>
+          <button class="navbar-toggler" type="button" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
-          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-collapse" id="navbarNavAltMarkup">
             <div class="navbar-nav">
-              <a class="nav-link" aria-current="page" href="../../index.html#projects-container">Proyectos</a>
-              <a class="nav-link" href="../../index.html#competence-section">Habilidades</a>
-              <a class="nav-link" href="../../index.html#skills-section-anchor">Sobre mi</a>
+              <a class="nav-link nav-item" aria-current="page" href="#projects-container">Proyectos</a>
+              <a class="nav-link" href="#competence-section">Habilidades</a>
+              <a class="nav-link" href="#skills-section-anchor">Sobre mi</a>
             </div>
             <div class="call-action-section">
+              <div class="mobile-menu-contact">
+                <p><span aria-hidden="true">●</span> Es hora de dar forma a tu próxima idea.</p>
+                <a class="mobile-menu-email" href="mailto:info@sarahwitheh.com">info@sarahwitheh.com</a>
+              </div>
+              <!-- <button class="custom-button button-white" onclick="window.location.href='contact.html';">¿HABLAMOS?  🡥</button> -->
               <button class="cta-button" onclick="window.location.href='contact.html';">¿HABLAMOS? <span class="cta-arrow" aria-hidden="true">🡥</span></button>
             </div>
           </div>
@@ -374,6 +379,7 @@
 
     <!-- === Script === -->
     <script src="../assets/js/script.js"></script>
+    <script src="../../assets/js/mobile-navbar.js"></script>
     <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
