@@ -1414,6 +1414,11 @@ footer a:hover::after {
 @media (max-width: 767.98px) {
     #art-director-section, #impact-section, #skills-section{padding:0px 20px 0px 20px}
     .filtros{padding:0px 20px 30px 20px}
+    footer a::after {
+        content: " ↗";
+        font-family: Arial, sans-serif;
+    }
+
     .more-btn::before,
     .more-btn:hover::before,
     .more-btn.smooth-exit::before {
