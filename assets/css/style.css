@@ -1419,6 +1419,16 @@ footer a:hover::after {
         font-family: Arial, sans-serif;
     }
 
+    .cta-arrow {
+        font-size: 0;
+    }
+
+    .cta-arrow::after {
+        content: "↗";
+        font-family: Arial, sans-serif;
+        font-size: 14px;
+    }
+
     .more-btn::before,
     .more-btn:hover::before,
     .more-btn.smooth-exit::before {
