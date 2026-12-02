@@ -712,7 +712,8 @@ p.card-text{
 
 /* La flecha original se desvanece cuando se hace hover */
 .more-btn:hover::before {
-    content: '🡥';
+    /*content: '🡥';*/
+    content:"\2197";
     position: absolute;
     top: 30%;
     left: 115px;

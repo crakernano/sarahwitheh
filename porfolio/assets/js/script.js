@@ -21,6 +21,6 @@ let swiperCard = new Swiper(".card-content", {
 
   breakpoints: {
     600: { slidesPerView: 2 },
-    968: { slidesPerView: 5 },
+    968: { slidesPerView: "auto" },
   },
 });
