@@ -56,7 +56,8 @@
 }
 
 .sample-img{
-    border-radius: 50px;
+    /* border-radius: 50px; */
+    border-radius: 20px;
     width: 386px;
     /*height: 282px;*/
 }
@@ -89,6 +90,10 @@ hr {
 
 }
 
+footer{text-align: start;}
+
+
+
 @media (min-width: 968px){
     .card-content .swiper-slide{width: 327px;}
     .card-content .card-image{width: 100%;}
@@ -103,6 +108,10 @@ hr {
     .separador{height: 50px;}
     footer h3{text-align: end;}
     footer p{text-align: end;}
+    .footer-tablet{display: block;}
+    .footer-tablet .social-menu ul{justify-content: flex-end;}    
+    .footer-mobile{display: none;}
+    .footer-desktop{display: none;}
 
 }
 
@@ -117,6 +126,8 @@ hr {
         width: 100%;
         text-align: left;
     }
+
+    .footer .social-menu ul{justify-content: flex-end;}
 }
 
 .footer{
@@ -130,6 +141,20 @@ hr {
 
 .footer .social-menu ul{
     display: flex;
-    justify-content: flex-end;
+    /*justify-content: flex-end;*/
+    justify-content: flex-start;
     padding-left: 0;
+}
+
+@media (max-width: 768px) {
+    .footer-tablet .social-menu ul {
+        justify-content: flex-end;
+    }
+    .footer-tablet .tablet-footer-nav-menu {
+        grid-template-columns: minmax(0, 1fr);
+        justify-items: start;
+        text-align: left;
+    }
+
+    #header-menu{margin-left: 0;}
 }

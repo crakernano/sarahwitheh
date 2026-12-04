@@ -1524,9 +1524,7 @@ footer a:hover::after {
     
 }
 
-.mobile-menu-contact {
-    display: none;
-}
+.mobile-menu-contact {display: none;}
 
 @media (max-width: 991.98px) {
     nav.navbar {
@@ -1684,3 +1682,22 @@ footer a:hover::after {
         transition: none;
     }
 }
+
+/* @media (min-width: 1101px) {
+  .footer-desktop {
+    padding-inline: 10%;
+  }
+
+  .footer-desktop > .footer-container {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 1.5rem;
+    width: 100%;
+    margin: 5% 0 0;
+  }
+
+  .footer-desktop > .footer-container > [class*="col-"] {
+    width: auto;
+    max-width: none;
+  }
+} */
