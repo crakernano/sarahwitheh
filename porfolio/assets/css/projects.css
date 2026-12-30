@@ -90,7 +90,7 @@ hr {
 
 }
 
-footer{text-align: start;}
+/* footer{text-align: start;} */
 
 
 
@@ -106,16 +106,16 @@ footer{text-align: start;}
     .project-header-img img{height: auto;}
     .sample-img, .img-outstanding{height: auto; margin-bottom: 1rem;}
     .separador{height: 50px;}
-    footer h3{text-align: end;}
+    /* footer h3{text-align: end;}
     footer p{text-align: end;}
     .footer-tablet{display: block;}
     .footer-tablet .social-menu ul{justify-content: flex-end;}    
     .footer-mobile{display: none;}
-    .footer-desktop{display: none;}
+    .footer-desktop{display: none;} */
 
 }
 
-@media (max-width: 767px){
+/* @media (max-width: 767px){
     .footer-mobile .footer-nav-menu{
         flex-direction: column;
         text-align: left;
@@ -128,9 +128,9 @@ footer{text-align: start;}
     }
 
     .footer .social-menu ul{justify-content: flex-end;}
-}
+} */
 
-.footer{
+/* .footer{
     text-align: right;
 }
 
@@ -141,36 +141,26 @@ footer{text-align: start;}
 
 .footer .social-menu ul{
     display: flex;
-    /*justify-content: flex-end;*/
     justify-content: flex-start;
     padding-left: 0;
-}
+} */
 
 @media (max-width: 768px) {
-    .footer-tablet .social-menu ul {justify-content: flex-end; list-style: none;}
-    .social-menu ul li{list-style: none;}
+    /* .footer-tablet .social-menu ul {justify-content: flex-end; list-style: none;}
     .footer-tablet .tablet-footer-nav-menu {
         grid-template-columns: minmax(0, 1fr);
         justify-items: start;
         text-align: left;
         list-style: none;
-    }
-
-    #header-menu nav.navbar > .container-fluid {
-        flex-wrap: nowrap;
-    }
-
+    } */
+    .social-menu ul li{list-style: none;}
+    #header-menu nav.navbar > .container-fluid {flex-wrap: nowrap;}
     #header-menu nav.navbar .navbar-brand,
-    #header-menu nav.navbar .navbar-toggler {
-        flex-shrink: 0;
-    }
-
-    #header-menu nav.navbar .navbar-toggler {
-        margin-left: auto;
-    }
+    #header-menu nav.navbar .navbar-toggler {flex-shrink: 0;}
+    #header-menu nav.navbar .navbar-toggler {margin-left: auto;}
 }
 
-@media (max-width: 767.98px) {
+/* @media (max-width: 767.98px) {
     .footer-tablet {
         display: none;
     }
@@ -201,4 +191,4 @@ footer{text-align: start;}
         place-self: center;
         line-height: 1;
     }
-}
+} */
