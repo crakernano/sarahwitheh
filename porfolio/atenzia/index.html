@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <title>Sarah website</title>
+    <title>Sarah Schaeflé | Art Director & Web Designer</title>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1"/>
     <link rel="icon" href="../../assets/img/favicon.png" type="image/svg+xml"/>
@@ -15,28 +15,36 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous"/>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
     <!-- <script src="../assets/js/infinity_carrusel.js"></script> -->
+
+    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.6.3/css/all.css" integrity="sha384-UHRtZLI+pbxtHCWp1t77Bi1L4ZtiqrqD80Kn4Z8NTSRyMA2Fd33n5dQ8lWUE00s/" crossorigin="anonymous">
     
     
   </head>
 <body>
 <script>AOS.init();</script>
-    <div class="container">
+    <div class="container" id="header-menu">
       <nav class="navbar navbar-expand-lg">
         <div class="container-fluid">
           <!--<a class="navbar-brand" href="#">SA_ЯⱯH<span style="color: #C30001;">WITHeH.</span></a>-->
           <a class="navbar-brand" href="../../index.html">SA_<span style="display: inline-block;transform: rotateY(180deg);">R</span><span style="display:inline-block;transform: rotateX(180deg);">A</span>H<span style="color: #C30001;">WITHeH.</span></a>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+          <button class="navbar-toggler" type="button" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
             <span class="navbar-toggler-icon"></span>
           </button>
-          <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+          <div class="navbar-collapse" id="navbarNavAltMarkup">
             <div class="navbar-nav">
-              <a class="nav-link" aria-current="page" href="../../index.html#projects-container">Proyectos</a>
+              <a class="nav-link nav-item" aria-current="page" href="../../index.html#projects-container">Proyectos</a>
               <a class="nav-link" href="../../index.html#competence-section">Habilidades</a>
               <a class="nav-link" href="../../index.html#skills-section-anchor">Sobre mi</a>
             </div>
             <div class="call-action-section">
-              <button class="custom-button button-white">¿HABLAMOS?  🡥</button>
+              <div class="mobile-menu-contact">
+                <p><span aria-hidden="true">●</span> Es hora de dar forma a tu próxima idea.</p>
+                <a class="mobile-menu-email" href="mailto:info@sarahwitheh.com">info@sarahwitheh.com</a>
+              </div>
+              <!-- <button class="custom-button button-white" onclick="window.location.href='contact.html';">¿HABLAMOS?  🡥</button> -->
+              <button class="cta-button" onclick="window.location.href='../../contact.html';">¿HABLAMOS? <span class="cta-arrow" aria-hidden="true">🡥</span></button>
             </div>
           </div>
         </div>
@@ -50,7 +58,7 @@
         </div>
     </div>
     <div class="project-header-img">
-        <img src="../atenzia/assets/img/atenzia_cabecera.png" alt="American Expres"/>
+        <img src="../atenzia/assets/img/atenzia_cabecera.png" alt="Atenza"/>
     </div>
 
     </section> 
@@ -65,12 +73,15 @@
         </div>
 
         <div class="row" style="margin-top: 3rem;">
-          <div class="col-12 col-md-3" style="padding-bottom: 3rem;">
+          <div class="col-12 col-lg-3 order-1" style="padding-bottom: 3rem;">
             <span class="project-detail-subtitle">Cliente</span>
-            <p style="padding-top: 1rem;">Agencia de Marketing</p>                        
+            <p style="padding-top: 1rem;">Agencia de marketing</p>    
+            <hr>
+            <span class="project-detail-subtitle">Servicio</span>
+            <p style="padding-top: 1rem;">Redes sociales</p>   
           </div>
-          <div class="col-12 col-md-2"></div>
-          <div class="col-12 col-md-7">            
+          <div class="col-12 col-lg-2 order-2"></div>
+          <div class="col-12 col-lg-7 order-3">            
             <p><b>Atenzia</b> impulsa un modelo de cuidado donde la tecnología y la empatía se unen para mejorar
               la calidad de vida de las personas mayores. Más que un servicio, es una red humana que
               escucha, acompaña y protege. En una sociedad que envejece, <b>Atenzia</b> conecta con familias y
@@ -78,15 +89,6 @@
               innovadoras, monitorización inteligente y soporte continuo, la marca convierte el bienestar en
               una experiencia compartida.</p>
           </div>
-        </div>
-
-        <div class="row">
-          <div class="col-12 col-md-3" style="border-top: #E0E0E0 1px solid; padding-top: 3rem;" >
-            <span class="project-detail-subtitle">Servicios</span>
-            <p style="padding-top: 1rem;">Redes sociales</p>            
-          </div>
-          <div class="col-12 col-md-2"></div>
-          <div class="col-12 col-md-7" style="padding-top: 3rem;"><p></p></div>
         </div>
     </div>
     </div>
@@ -98,7 +100,7 @@
       <section data-aos="fade-up"> <!-- CARRUSEL-->
       <div class="container">
         <div class="row">
-          <div class="col-12 col-md-4"><img src="../atenzia/assets/img/atenzia_1.png" class="sample-img"></div>
+          <div class="col-12 col-md-4"><img src="../atenzia/assets/img/atenzia_1.png"class="sample-img"></div>
           <div class="col-12 col-md-4"><img src="../atenzia/assets/img/atenzia_2.png" class="sample-img"></div>
           <div class="col-12 col-md-4"><img src="../atenzia/assets/img/atenzia_3.png" class="sample-img"></div>
         </div>
@@ -122,39 +124,36 @@
         </div>
       </section> <!--Fin de la IDEA-->
     <div class="separador"></div>
-    <section data-aos="fade-up"> <!-- Imagenes destacadas-->
+    <section data-aos="fade-up" class="project-gallery"> <!-- Imagenes destacadas-->
       <div class="container">
         <div class="row">
           <div class="col-12 col-md-6">            
-            <img src="assets/img/atenzia_destacado_1.png" alt="American Expres" class="img-outstanding"/>
+            <img src="assets/img/atenzia_destacado_1.png" alt="Atenza" class="img-outstanding"/>
           </div>
           <div class="col-12 col-md-6">            
-            <img src="assets/img/atenzia_destacado_2.png" alt="American Expres" class="img-outstanding"/>
+            <img src="assets/img/atenzia_destacado_2.png" alt="Atenza" class="img-outstanding"/>
           </div>
         </div>
         </div>
       </section> <!--Fin de las imagenes destacadas-->
 <div class="separador"></div>
 <!-- Proyectos relacionados--> 
-    <section class="container" data-aos="fade-up" style="max-width: 1770px; margin-left: 14.5%;">
-      <span style="display: block; margin-bottom: 1rem;">SIGUE MIRANDO</span>
-      <h2 class="section-title" style="margin-bottom: 3rem;">Proyectos relacionados</h2>
+    <section data-aos="fade-up"> <!-- IDEA-->
+      <div class="container">
+        <div class="row">
+          <div class="col-12">    
+          <span style="display: block; margin-bottom: 1rem;">SIGUE MIRANDO</span>
+          <h2 class="section-title" style="margin-bottom: 3rem;">Proyectos relacionados</h2>
+          </div>
+        </div>
+      </div>
+    </section>    
+    
+    <section class="container" data-aos="fade-up" style="max-width: 1770px; /*margin-left: 14.5%;*/">
       <div class="card-container swiper">
         <div class="card-content">
           <div class="swiper-wrapper">
-            <!-- Article -->
-            <article class="card-article swiper-slide">
-              <div class="card-image">
-                <a href="../americanExpres/index.html">
-                  <img
-                    src="../../assets/img/carrusel/american_express_carrusel.png"
-                    alt="American Express"
-                    class="card-img"
-                  />
-                </a>
-                <div class="card-shadow"></div>
-              </div>
-            </article>
+            
             <!-- Article -->
             <article class="card-article swiper-slide">
               <div class="card-image">
@@ -241,6 +240,20 @@
             <!-- Article -->
             <article class="card-article swiper-slide">
               <div class="card-image">
+                <a href="../atenzia/index.html">
+                <img
+                  src="../../assets/img/carrusel/atenzia_carrusel.png"
+                  alt="Atenzia"
+                  class="card-img"
+                />
+                </a>
+                <div class="card-shadow"></div>
+              </div>
+            </article>
+
+            <!-- Article -->
+            <article class="card-article swiper-slide">
+              <div class="card-image">
                 <a href="../mmAcademy/index.html">
                 <img
                   src="../../assets/img/carrusel/mmAcademy_carrusel.png"
@@ -270,35 +283,92 @@
     
     <div class="separador"></div>
 
-    <footer data-aos="fade-up">
-    <div class="row footer-container">
-        
-        <div class="col-sm-3">
-        <h3>Conóceme un poco en las redes sociales</h3>
-        <p style="margin-top: 2rem;">&copy;<span id="year"></span>, All rights reserved</p>
-        <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
-        <div class="social-menu">
-            <li><a href="https://www.behance.net/sarahwitheh#" target="_blank"><img src="../../assets/img/social/social_Be.png"/></a></li>
-            <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><img src="../../assets/img/social/social_Instagram.png"/></a></li>
-            <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><img src="../../assets/img/social/social_linkedn.png"/></a></li>
-        </div>
-        </div>
-        <div class="col-sm-3"></div>
-        <div class="col-sm-3" style="padding-top: 14px;">
-        <a href="../../index.html#projects-container">PROYECTOS</a>
-        <a href="../../index.html#competence-section">HABILIDADES</a>
-        </div>
-        <div class="col-sm-3" style="padding-top: 14px;">
-        <a href="../../contact.html">CONTACTO</a>
-        <a href="../../index.html#skills-section-anchor">SOBRE MI</a>
-        </div>
+<footer data-aos="fade-up" class="footer footer-desktop" role="contentinfo">
+  <div class="row footer-container">    
+    <div class="col-sm-3">
+      <h3>Conóceme un poco en las redes sociales</h3>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+      <div class="social-menu">        
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
     </div>
-    </footer> 
+    <div class="col-sm-3"></div>
+    <div class="col-sm-3" style="padding-top: 14px;">
+      <a href="#projects-container">PROYECTOS</a>
+      <a href="#competence-section">HABILIDADES</a>
+    </div>
+    <div class="col-sm-3" style="padding-top: 14px;">
+      <a href="contact.html">CONTACTO</a>
+      <a href="#skills-section-anchor">SOBRE MI</a>
+    </div>    
+  </div>
+  </div>
+</footer>
+
+<!-- Footer para tablet -->
+<footer data-aos="fade-up" class="footer footer-tablet" role="contentinfo">
+  <div class="row footer-container">
+    <div class="col-sm-12">
+      <ul class="tablet-footer-nav-menu">
+        <li><a href="#projects-container">PROYECTOS</a></li>
+        <li><a href="#competence-section">HABILIDADES</a></li>
+        <li><a href="contact.html">CONTACTO</a></li>
+        <li><a href="#skills-section-anchor">SOBRE MI</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="row footer-container">    
+    <div class="col-sm-12">
+      <h3>Conóceme un poco en las redes sociales</h3>
+      <div class="social-menu">
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+    </div>
+  </div>
+  </div>
+</footer>
+<!-- Footer para móvil -->
+<footer data-aos="fade-up" class="footer footer-mobile" role="contentinfo">
+  <div class="row footer-container-mobile">
+  <div class="col-12" style="padding-top: 14px;">
+    <div class="row">
+      <div class="col-6">
+        <a href="#projects-container">PROYECTOS</a>
+        <a href="#competence-section">HABILIDADES</a>
+      </div>
+      <div class="col-6">
+        <a href="contact.html">CONTACTO</a>
+        <a href="#skills-section-anchor">SOBRE MI</a>
+      </div>
+    </div>
+    <h3>Descubre un poco más en las redes sociales</h3>
+      <div class="social-menu">
+        <ul>
+          <li><a href="https://www.behance.net/sarahwitheh" target="_blank"><i class="fab fa-brands fa-behance icon"></i></a></li>
+          <li><a href="https://www.instagram.com/sarah.s.witheh/" target="_blank"><i class="fab fa-brands fa-instagram icon"></i></a></li>
+          <li><a href="https://www.linkedin.com/in/sarah-schaeflé-062235184/" target="_blank"><i class="fab fa-linkedin-in icon"></i></a></li>
+        </ul>
+      </div>
+      <p style="margin-top: 2rem;">&copy;<span id="year" class="year"></span>, All rights reserved</p>
+      <p style="margin-top: -.5rem;">info@sarahwitheh.com</p>
+</footer>
         <!-- === Swiper JS === -->
     <script src="../assets/js/swiper-bundle-min.js"></script>
 
     <!-- === Script === -->
     <script src="../assets/js/script.js"></script>
+    <script src="../../assets/js/mobile-navbar.js"></script>
     <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
